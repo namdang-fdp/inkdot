@@ -1,0 +1,9 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "inkdot",
+  "outputfilename": "inkdot",
+  "frontend:install": "",
+  "frontend:build": "",
+  "assetdir": "frontend",
+  "build:tags": "webkit2_41"
+}

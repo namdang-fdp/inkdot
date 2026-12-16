@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Inkdot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="notes" aria-selected="true">Notes</button>
+  <button role="tab" data-tab="todos">Todos</button>
+  <button role="tab" data-tab="stats">Stats</button>
+</nav>
+
+<main>
+  <section id="notes" class="view">
+    <aside class="list">
+      <button id="new-note" class="primary">+ New note <kbd>Ctrl N</kbd></button>
+      <ul id="note-list"></ul>
+    </aside>
+    <div class="editor-wrap">
+      <div id="editor" contenteditable="true" spellcheck="false" aria-label="Note" data-empty="Write something… paste images with Ctrl+V"></div>
+      <footer class="editor-bar">
+        <span id="save-state"></span>
+        <button id="delete-note" class="ghost">Delete</button>
+      </footer>
+    </div>
+  </section>
+
+  <section id="todos" class="view" hidden>
+    <form id="todo-form">
+      <input id="todo-input" placeholder="Add a todo and press Enter" autocomplete="off" aria-label="New todo">
+    </form>
+    <ul id="todo-list"></ul>
+  </section>
+
+  <section id="stats" class="view" hidden>
+    <div class="cards" id="cards"></div>
+    <div class="heatmap-wrap">
+      <h2>Last 12 months</h2>
+      <div id="heatmap"></div>
+      <div class="legend">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

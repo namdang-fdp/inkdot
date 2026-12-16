@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Inkdot app icon</title>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#18181b"/>
+  <g transform="translate(56.32 56.32) scale(0.56)">
+    <path fill="#216e39" d="M32 180 A44 44 0 1 0 120 180 A44 44 0 1 0 32 180 Z"/>
+    <path fill="#30a14e" d="M136 180 A44 44 0 1 0 224 180 A44 44 0 1 0 136 180 Z"/>
+    <path fill="#30a14e" d="M32 76 A44 44 0 1 0 120 76 A44 44 0 1 0 32 76 Z"/>
+    <path fill="#39d353" d="M180 32 H224 V76 A44 44 0 0 1 180 120 A44 44 0 0 1 136 76 A44 44 0 0 1 180 32 Z"/>
+  </g>
+</svg>
